@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delcy Jivrajani — Graphic Designer &amp; Marketing Executive</title>
+  <meta
+    name="description"
+    content="Portfolio of Delcy Jivrajani — Graphic Designer, Marketing Executive, Social Media Manager, and Creative Editor crafting brand identities, high-impact social campaigns, and UI/UX experiences."
+  />
+
+  <!-- Studio Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Optional Designer 12-Col Artboard Grid Overlay -->
+  <div class="artboard-grid" aria-hidden="true">
+    <div class="artboard-grid-inner">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- Custom Studio Cursor (Desktop Pointer) -->
+  <div class="studio-cursor" aria-hidden="true">
+    <span class="studio-cursor-label"></span>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Primary Navigation">
+      <a href="#top" class="brand-mark" aria-label="Delcy Jivrajani Home">
+        <span class="brand-dot"></span>
+        <span class="brand-text">DELCY<span class="brand-muted">.STUDIO</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-section="about">About Me</a></li>
+        <li><a href="#education" data-section="education">Education</a></li>
+        <li><a href="#skills" data-section="skills">Skills</a></li>
+        <li><a href="#experience" data-section="experience">Experience</a></li>
+        <li><a href="#portfolio" data-section="portfolio">Portfolio</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-tools">
+        <button
+          id="gridToggle"
+          class="tool-btn"
+          type="button"
+          title="Toggle Designer Artboard Grid"
+          aria-pressed="false"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 9h16M4 15h16M9 4v16M15 4v16" />
+          </svg>
+          <span class="tool-label">Grid</span>
+        </button>
+
+        <button
+          id="themeToggle"
+          class="tool-btn"
+          type="button"
+          title="Switch Studio Canvas Theme"
+          aria-label="Toggle Dark and Light Mode"
+        >
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+        </button>
+
+        <a href="portfolio.pdf" download class="btn-pdf" title="Download Original PDF Portfolio">
+          <span>PDF</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+          </svg>
+        </a>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Open Navigation Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: Inspired by PDF Cover Iridescent Studio Light -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-mesh" aria-hidden="true">
+        <div class="mesh-orb orb-amber"></div>
+        <div class="mesh-orb orb-teal"></div>
+        <div class="mesh-orb orb-coral"></div>
+        <div class="mesh-noise"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="studio-status-bar">
+            <span class="status-pill">
+              <span class="pulse-dot"></span>
+              Available for Creative &amp; Brand Roles
+            </span>
+            <span class="coord-readout" id="coordReadout" aria-hidden="true">X:0000 Y:0000</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line-reveal">Visual</span>
+            <span class="line-reveal accent-serif"><em>Storytelling</em></span>
+            <span class="line-reveal">&amp; Brand Growth.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Delcy Jivrajani</strong> — a Graphic Designer &amp; Marketing Executive
+            building cohesive brand identities, scroll-stopping social media ecosystems, and
+            pixel-perfect UI/UX experiences.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn-primary">
+              <span>Explore Selected Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn-secondary">Let’s Collaborate</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-num">1.5+</span>
+              <span class="metric-label">Years Experience</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-num">MScIT</span>
+              <span class="metric-label">Tech × Commerce</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-num">360°</span>
+              <span class="metric-label">Design &amp; Social</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tactile Interactive Polaroid Card (Signature PDF Reference) -->
+        <div class="hero-visual">
+          <div class="polaroid-stage" id="polaroidTilt" data-cursor="TILT ME">
+            <div class="studio-tape" aria-hidden="true"></div>
+            <div class="polaroid-frame">
+              <div class="polaroid-photo-wrap">
+                <img
+                  src="assets/delcy-portrait.jpg"
+                  alt="Delcy Jivrajani — Graphic Designer and Marketing Executive"
+                  class="polaroid-photo"
+                />
+                <span class="crop-mark tl" aria-hidden="true"></span>
+                <span class="crop-mark tr" aria-hidden="true"></span>
+                <span class="crop-mark bl" aria-hidden="true"></span>
+                <span class="crop-mark br" aria-hidden="true"></span>
+              </div>
+              <div class="polaroid-caption">
+                <span class="polaroid-hello">Hello, I'm Delcy Jivrajani!</span>
+                <span class="polaroid-tag">CREATIVE DIRECTOR / MARKETER</span>
+              </div>
+            </div>
+
+            <!-- Floating Swatch Palette Sticker -->
+            <div class="floating-swatch-card" aria-hidden="true">
+              <span class="swatch-title">STUDIO PALETTE</span>
+              <div class="swatch-dots">
+                <i style="background:#f59e0b"></i>
+                <i style="background:#10b981"></i>
+                <i style="background:#ea580c"></i>
+                <i style="background:#f3f1ec"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinetic Studio Ticker -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>BRAND IDENTITY</span><span class="sep">✦</span>
+          <span>SOCIAL MEDIA ECOSYSTEMS</span><span class="sep">✦</span>
+          <span>UI / UX DESIGN</span><span class="sep">✦</span>
+          <span>LOGO DESIGN</span><span class="sep">✦</span>
+          <span>REELS &amp; VIDEO EDITING</span><span class="sep">✦</span>
+          <span>CREATIVE DIRECTION</span><span class="sep">✦</span>
+          <span>BRAND IDENTITY</span><span class="sep">✦</span>
+          <span>SOCIAL MEDIA ECOSYSTEMS</span><span class="sep">✦</span>
+          <span>UI / UX DESIGN</span><span class="sep">✦</span>
+          <span>LOGO DESIGN</span><span class="sep">✦</span>
+          <span>REELS &amp; VIDEO EDITING</span><span class="sep">✦</span>
+          <span>CREATIVE DIRECTION</span><span class="sep">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME & THREE PILLARS -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">[ 01 — ABOUT ME ]</span>
+          <h2 class="section-title">
+            Design with <em class="accent-serif">purpose,</em><br />
+            manage with <em class="accent-serif">intent.</em>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-paragraph">
+              I am a Graphic Designer and Marketing Executive specializing in building cohesive
+              brand identities and high-performing social media ecosystems. With a dual focus on
+              aesthetic excellence and strategic growth, I transform brand visions into digital
+              experiences that resonate, engage, and convert.
+            </p>
+            <p class="body-paragraph">
+              As a multi-disciplinary Social Media Manager and Creative Editor, I combine strategic
+              platform management with expert graphic design and video editing — turning complex
+              marketing goals into scroll-stopping digital content from pixel-perfect layouts to
+              comprehensive social campaigns.
+            </p>
+
+            <div class="studio-photo-banner">
+              <img
+                src="assets/studio-colorwheel.jpg"
+                alt="Color wheel and brand palette planning workspace"
+                loading="lazy"
+              />
+              <div class="studio-photo-caption">
+                <span>COLOR THEORY × STRATEGY</span>
+                <span>Every visual asset serves a measurable goal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillars-stack">
+            <article class="pillar-card reveal">
+              <div class="pillar-num">01</div>
+              <div class="pillar-body">
+                <h3>Creative Direction</h3>
+                <p>Brand Identity, Typography, Layout Design, and Visual Assets engineered for instant brand recall.</p>
+                <div class="chip-row">
+                  <span class="chip">Brand Identity</span>
+                  <span class="chip">Typography</span>
+                  <span class="chip">Layout Design</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-num">02</div>
+              <div class="pillar-body">
+                <h3>Marketing Strategy</h3>
+                <p>Campaign Planning, Market Research, and Content Funnels built to guide audiences from impression to conversion.</p>
+                <div class="chip-row">
+                  <span class="chip">Planning</span>
+                  <span class="chip">Market Research</span>
+                  <span class="chip">Content Funnels</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-num">03</div>
+              <div class="pillar-body">
+                <h3>Social Media Management</h3>
+                <p>Community Engagement, Paid Social execution, and Analytics/Reporting that scale reach and engagement.</p>
+                <div class="chip-row">
+                  <span class="chip">Community</span>
+                  <span class="chip">Paid Social</span>
+                  <span class="chip">Analytics</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS BENTO STUDIO -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header split reveal">
+          <div>
+            <span class="section-index">[ 02 — PERSONAL SKILLS ]</span>
+            <h2 class="section-title">
+              Where technical precision meets <em class="accent-serif">creative craft.</em>
+            </h2>
+          </div>
+          <p class="section-intro">
+            Leveraging a Master’s in IT and a foundation in Accountancy to bring structured,
+            data-backed precision to every creative asset and marketing campaign.
+          </p>
+        </div>
+
+        <div class="skills-bento">
+          <article class="skill-card skill-wide reveal">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m10 9 5 3-5 3V9Z" />
+              </svg>
+            </div>
+            <span class="skill-tag">PRODUCTION</span>
+            <h3>Multimedia Production (Video &amp; Photo)</h3>
+            <p>
+              Expert-level editing and visual storytelling. Transforming raw footage into
+              high-energy Reels, Shorts, and cinematic brand content, paired with professional-grade
+              photo manipulation and retouching.
+            </p>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+            </div>
+            <span class="skill-tag">GROWTH</span>
+            <h3>Social Media Strategy &amp; Management</h3>
+            <p>
+              End-to-end management from content planning to community engagement, using data-driven
+              insights to manage social budgets and drive conversions.
+            </p>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18M9 21V9" />
+              </svg>
+            </div>
+            <span class="skill-tag">INTERFACE</span>
+            <h3>UI/UX &amp; Design</h3>
+            <p>
+              Advanced proficiency in computer applications and UI/UX design. Crafting intuitive
+              app interfaces and pixel-perfect layouts where UX matches visual craft.
+            </p>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 3v18h18" />
+                <path d="m19 9-5 5-4-4-3 3" />
+              </svg>
+            </div>
+            <span class="skill-tag">DATA &amp; LOGIC</span>
+            <h3>Technical Strategy &amp; Analytics</h3>
+            <p>
+              Combining a background in Information Technology and Accountancy to build
+              structured, measurable, data-backed marketing solutions.
+            </p>
+          </article>
+
+          <article class="skill-card skill-wide reveal">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                <path d="M2 2l7.586 7.586" />
+              </svg>
+            </div>
+            <span class="skill-tag">STORYTELLING</span>
+            <h3>Creative Content &amp; Copywriting</h3>
+            <p>
+              A unique blend of “Art &amp; Craft” sensibilities and professional blog writing —
+              crafting compelling narratives and tactile visual styles that give brands a distinct,
+              authentic, and human voice.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT PORTFOLIO SHOWCASE -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header split reveal">
+          <div>
+            <span class="section-index">[ 03 — PROJECT PORTFOLIO ]</span>
+            <h2 class="section-title">
+              Selected Works <em class="accent-serif">&amp; Case Studies</em>
+            </h2>
+          </div>
+
+          <!-- Interactive Category Filter Tabs -->
+          <div class="filter-bar" role="tablist" aria-label="Filter Portfolio Works">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              All Work <span>10</span>
+            </button>
+            <button class="filter-btn" data-filter="social" role="tab" aria-selected="false">
+              Social Media <span>6</span>
+            </button>
+            <button class="filter-btn" data-filter="logo" role="tab" aria-selected="false">
+              Brand &amp; Logos <span>3</span>
+            </button>
+            <button class="filter-btn" data-filter="uiux" role="tab" aria-selected="false">
+              UI/UX Design <span>1</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Social Media 1: Maggi -->
+          <article class="work-card reveal" data-category="social" data-id="maggi" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb work-thumb-contain">
+              <img src="assets/social-maggi.png" alt="Sale Season Maggi 70gm Social Media Post Design" loading="lazy" />
+              <span class="work-badge">Social Media</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>Sale Season — Retail Promo</h3>
+                <span class="work-year">Campaign Post</span>
+              </div>
+              <p>Playful receipt-pop visual with bold 33% price tag &amp; geometric Memphis accents.</p>
+            </div>
+          </article>
+
+          <!-- Social Media 2: Kurkure -->
+          <article class="work-card reveal" data-category="social" data-id="kurkure" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb work-thumb-contain">
+              <img src="assets/social-kurkure.png" alt="Special Offers Kurkure 50% Off Social Media Creative" loading="lazy" />
+              <span class="work-badge">Social Media</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>Special Offers — 50% Off</h3>
+                <span class="work-year">FMCG Creative</span>
+              </div>
+              <p>High-contrast citrus orange &amp; emerald retail callout built to stop thumb-scrolls.</p>
+            </div>
+          </article>
+
+          <!-- Social Media 3: Next Level Personalization -->
+          <article class="work-card reveal" data-category="social" data-id="personalize" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb work-thumb-contain">
+              <img src="assets/social-personalize.png" alt="Next Level Personalization Passport Holder Post Design" loading="lazy" />
+              <span class="work-badge">Social Media</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>Next Level Personalization</h3>
+                <span class="work-year">Product Spotlight</span>
+              </div>
+              <p>Feature-driven lifestyle product post highlighting custom engraving &amp; travel charms.</p>
+            </div>
+          </article>
+
+          <!-- Social Media 4: Office Secret Santa -->
+          <article class="work-card reveal" data-category="social" data-id="santa" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb work-thumb-contain">
+              <img src="assets/social-secret-santa.png" alt="Office Secret Santa Festive Gift Social Post" loading="lazy" />
+              <span class="work-badge">Social Media</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>Office Secret Santa</h3>
+                <span class="work-year">Seasonal Campaign</span>
+              </div>
+              <p>Conversational UI chat-bubble storytelling paired with festive gift manipulation.</p>
+            </div>
+          </article>
+
+          <!-- Social Media 5: Happy Work Anniversary -->
+          <article class="work-card reveal" data-category="social" data-id="anniversary" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb work-thumb-contain">
+              <img src="assets/social-anniversary.png" alt="Happy Work Anniversary Corporate Team Post" loading="lazy" />
+              <span class="work-badge">Social Media</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>Work Anniversary Spotlight</h3>
+                <span class="work-year">Corporate Culture</span>
+              </div>
+              <p>Editorial monochrome portrait balanced with energetic orange &amp; teal corporate type.</p>
+            </div>
+          </article>
+
+          <!-- Social Media 6: Valentine's Day -->
+          <article class="work-card reveal" data-category="social" data-id="valentine" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb work-thumb-contain">
+              <img src="assets/social-valentine.png" alt="Valentine's Day Calendar Teaser Social Post" loading="lazy" />
+              <span class="work-badge">Social Media</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>Valentine’s Day Countdown</h3>
+                <span class="work-year">Seasonal Teaser</span>
+              </div>
+              <p>Tactile calendar-grid layout pinning a custom gift box right on Feb 14.</p>
+            </div>
+          </article>
+
+          <!-- Logo 1: NexaTech -->
+          <article class="work-card work-card-tall reveal" data-category="logo" data-id="nexatech" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb">
+              <img src="assets/logo-nexatech.jpg" alt="NexaTech 3D Monogram Logo Identity" loading="lazy" />
+              <span class="work-badge">Brand &amp; Logo</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>NexaTech</h3>
+                <span class="work-year">Tech Identity</span>
+              </div>
+              <p>Circuit-inspired ‘N’ monogram engineered across dark, light, and blue 3D brand blocks.</p>
+            </div>
+          </article>
+
+          <!-- Logo 2: Mayur Fashion -->
+          <article class="work-card work-card-tall reveal" data-category="logo" data-id="mayur" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb">
+              <img src="assets/logo-mayur.png" alt="Mayur Fashion Peacock Logo and Packaging Suite" loading="lazy" />
+              <span class="work-badge">Brand &amp; Logo</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>Mayur Fashion</h3>
+                <span class="work-year">Apparel Identity</span>
+              </div>
+              <p>Regal peacock emblem &amp; gold serif wordmark applied to luxury retail packaging.</p>
+            </div>
+          </article>
+
+          <!-- Logo 3: Jiya Cha -->
+          <article class="work-card work-card-tall reveal" data-category="logo" data-id="jiyacha" data-cursor="INSPECT" tabindex="0">
+            <div class="work-thumb">
+              <img src="assets/logo-jiyacha.png" alt="Jiya Cha Assam Tea Logo and Packaging Design" loading="lazy" />
+              <span class="work-badge">Brand &amp; Logo</span>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-top">
+                <h3>Jiya Cha</h3>
+                <span class="work-year">Beverage Packaging</span>
+              </div>
+              <p>Fusion of Assam tea hills &amp; steaming teacup symbol across kraft pouches and tins.</p>
+            </div>
+          </article>
+
+          <!-- UI/UX Featured Case Study: Mulshi Hours -->
+          <article class="work-card work-card-featured reveal" data-category="uiux" data-id="mulshi" data-cursor="PROTOTYPE" tabindex="0">
+            <div class="featured-ui-grid">
+              <div class="featured-ui-copy">
+                <span class="work-badge">UI / UX Design Case Study</span>
+                <h3>Mulshi Hours — Luxury Real Estate Web Experience</h3>
+                <p>
+                  Full-page desktop UI/UX architecture crafted for Siddhi Buildcon / Bhoomi:
+                  “Rebuilding Mumbai’s Future, One Landmark at a Time.” Designed with warm terracotta
+                  overlays, serif luxury typography, interactive location maps, curated amenity cards,
+                  and a “Visual Poetry” residence gallery.
+                </p>
+
+                <div class="ui-mode-pills" aria-label="Preview mode">
+                  <button type="button" class="ui-pill active" data-ui-preview="laptop">Laptop Hero</button>
+                  <button type="button" class="ui-pill" data-ui-preview="scroll">Scroll Full Page</button>
+                </div>
+
+                <div class="featured-cta-row">
+                  <button type="button" class="btn-primary btn-sm open-mulshi">
+                    <span>Launch Interactive Inspector</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="featured-ui-stage">
+                <div id="uiPreviewLaptop" class="ui-preview-pane active">
+                  <img src="assets/uiux-mulshi-laptop.png" alt="Mulshi Hours Hero Website Mockup on Laptop" loading="lazy" />
+                </div>
+                <div id="uiPreviewScroll" class="ui-preview-pane">
+                  <div class="mini-browser">
+                    <div class="mini-browser-bar">
+                      <span></span><span></span><span></span>
+                      <div class="mini-url">mulshihours.com — scroll inside</div>
+                    </div>
+                    <div class="mini-browser-viewport">
+                      <img src="assets/uiux-mulshi-full.png" alt="Mulshi Hours Full Scrollable Website UI Design" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE & EDUCATION TIMELINE -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="exp-edu-grid">
+          <!-- Work Experience -->
+          <div class="exp-column reveal">
+            <span class="section-index">[ 04 — WORK EXPERIENCE ]</span>
+            <h2 class="section-title">
+              Experience <em class="accent-serif">in Action</em>
+            </h2>
+            <p class="body-paragraph">
+              Over the past 1.5 years, I have specialized in bridging the gap between technical
+              infrastructure and creative storytelling — from developing intuitive UI/UX for mobile
+              applications to managing large-scale digital event systems.
+            </p>
+
+            <div class="exp-highlight-card">
+              <div class="exp-badge-row">
+                <span class="exp-duration">1.5 Years Experience</span>
+                <span class="exp-live">Current Focus</span>
+              </div>
+              <h3>Graphic Designer &amp; Marketing Executive</h3>
+              <p>
+                Spearheading social strategy and creative production. Managing the full content
+                lifecycle — including high-end video editing and graphic design — to enhance brand
+                presence and drive measurable audience engagement.
+              </p>
+              <ul class="exp-points">
+                <li>Full content lifecycle management from ideation to analytics</li>
+                <li>High-impact social creatives, brand identities &amp; packaging</li>
+                <li>UI/UX layout systems &amp; high-retention Reels/Shorts editing</li>
+              </ul>
+            </div>
+
+            <div class="exp-poster-card">
+              <img src="assets/studio-pencils.jpg" alt="Design typography poster and drafting pencils" loading="lazy" />
+              <div class="exp-poster-overlay">
+                <span>CRAFT &amp; PRECISION</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="edu-column" id="education">
+            <div class="reveal">
+              <span class="section-index">[ 05 — EDUCATION ]</span>
+              <h2 class="section-title">
+                Academic <em class="accent-serif">Foundation</em>
+              </h2>
+              <p class="body-paragraph">
+                Combining an advanced technical background in MScIT and PGDCA with Commerce &amp;
+                Accountancy — a rare hybrid of analytical logic and creative execution.
+              </p>
+            </div>
+
+            <div class="timeline">
+              <article class="timeline-item reveal">
+                <div class="timeline-marker">01</div>
+                <div class="timeline-content">
+                  <span class="timeline-school">GLS University, Ahmedabad</span>
+                  <h3>MScIT (Master of Science in IT)</h3>
+                  <p>
+                    Combining a Master’s in IT with a solid foundation in Commerce, bringing a
+                    structured, analytical approach to social media management and visual design.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-item reveal">
+                <div class="timeline-marker">02</div>
+                <div class="timeline-content">
+                  <span class="timeline-school">GLS University, Ahmedabad</span>
+                  <h3>PGDCA (Post Graduate Diploma in Computer Applications)</h3>
+                  <p>
+                    Combining technical expertise with creative design principles to build seamless
+                    digital experiences and responsive interfaces.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-item reveal">
+                <div class="timeline-marker">03</div>
+                <div class="timeline-content">
+                  <span class="timeline-school">MKBU</span>
+                  <h3>BCom (Bachelor of Commerce)</h3>
+                  <p>
+                    Accountancy graduate blending business logic with creative storytelling to drive
+                    brand growth and deliver measurable digital results.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & THANK YOU CTA -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-backdrop" aria-hidden="true">
+        <img src="assets/studio-pencils.jpg" alt="" loading="lazy" />
+        <div class="contact-scrim"></div>
+      </div>
+
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="section-index">[ 06 — LET'S WORK TOGETHER ]</span>
+          <h2 class="contact-big-title">
+            Thank You <br />
+            <em class="accent-serif">So Much!</em>
+          </h2>
+          <p class="contact-lead">
+            Looking for a Graphic Designer, Social Media Manager, or Marketing Executive who blends
+            visual craft with strategic thinking? Let’s create something memorable.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-info-item">
+              <span class="contact-label">EMAIL</span>
+              <div class="contact-value-row">
+                <a href="mailto:delcyjivrajani07@gmail.com">delcyjivrajani07@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="delcyjivrajani07@gmail.com" aria-label="Copy email">
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="contact-label">PHONE</span>
+              <div class="contact-value-row">
+                <a href="tel:9427145074">+91 9427145074</a>
+                <button type="button" class="copy-btn" data-copy="9427145074" aria-label="Copy phone number">
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="contact-label">SOCIAL</span>
+              <div class="contact-value-row">
+                <a
+                  href="https://www.linkedin.com/in/delcy-jivrajani-921982258"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="linkedin-link"
+                >
+                  LinkedIn Profile — Delcy Jivrajani
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 17L17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <h3>Start a Creative Brief</h3>
+          <p class="form-sub">Send a quick project note — opens directly in your mail app.</p>
+
+          <div class="field">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="name" placeholder="e.g. Aarav Mehta" required />
+          </div>
+
+          <div class="field">
+            <label for="projectType">Project Focus</label>
+            <select id="projectType" name="focus">
+              <option value="Brand & Logo Identity">Brand &amp; Logo Identity</option>
+              <option value="Social Media Management & Posts">Social Media Management &amp; Posts</option>
+              <option value="UI/UX Website Design">UI/UX Website Design</option>
+              <option value="Video Editing / Full-Time Role">Video Editing / Full-Time Role</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="senderMsg">Message</label>
+            <textarea id="senderMsg" name="message" rows="4" placeholder="Tell me about your brand, campaign, or role..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full">
+            <span>Compose Email to Delcy</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong>Delcy Jivrajani</strong> — Graphic Designer &amp; Marketing Executive.</p>
+      <div class="footer-links">
+        <a href="portfolio.pdf" download>Download Original PDF</a>
+        <a href="https://www.linkedin.com/in/delcy-jivrajani-921982258" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DESIGNER ARTBOARD LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-panel">
+      <header class="lightbox-header">
+        <div class="lightbox-header-left">
+          <span class="lightbox-cat" id="lightboxCat">CATEGORY</span>
+          <h3 id="lightboxTitle">Project Title</h3>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" id="lightboxPrev" class="lb-icon-btn" title="Previous Project (Left Arrow)" aria-label="Previous Project">←</button>
+          <button type="button" id="lightboxNext" class="lb-icon-btn" title="Next Project (Right Arrow)" aria-label="Next Project">→</button>
+          <button type="button" id="lightboxClose" class="lb-icon-btn lb-close" title="Close (Esc)" aria-label="Close Modal">✕</button>
+        </div>
+      </header>
+
+      <div class="lightbox-body">
+        <div class="lightbox-stage" id="lightboxStage">
+          <img id="lightboxImg" src="" alt="" />
+          <div id="lightboxScrollWrap" class="lightbox-scroll-wrap" hidden>
+            <div class="mini-browser-bar">
+              <span></span><span></span><span></span>
+              <div class="mini-url">Mulshi Hours — Full Interactive Scrollable Prototype</div>
+            </div>
+            <div class="lightbox-scroll-viewport">
+              <img src="assets/uiux-mulshi-full.png" alt="Mulshi Hours Full Scrollable Website Prototype" />
+            </div>
+          </div>
+        </div>
+
+        <aside class="lightbox-sidebar">
+          <div class="lb-block">
+            <span class="lb-label">DESIGN BRIEF</span>
+            <p id="lightboxDesc"></p>
+          </div>
+
+          <div class="lb-block">
+            <span class="lb-label">FOCUS &amp; DELIVERABLES</span>
+            <div id="lightboxTags" class="chip-row"></div>
+          </div>
+
+          <div class="lb-block">
+            <span class="lb-label">COLOR PALETTE (CLICK TO COPY HEX)</span>
+            <div id="lightboxSwatches" class="swatch-list"></div>
+          </div>
+
+          <div class="lb-block" id="lightboxUiToggleBlock" hidden>
+            <span class="lb-label">PROTOTYPE VIEW</span>
+            <div class="ui-mode-pills">
+              <button type="button" class="ui-pill active" id="lbViewLaptop">Laptop Mockup</button>
+              <button type="button" class="ui-pill" id="lbViewFull">Scrollable Full Page</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
